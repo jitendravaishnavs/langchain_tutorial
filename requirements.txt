@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+python-dotenv
+langchain_community
+faiss-cpu
+
+fastapi
+uvicorn[standard]
+beautifulsoup4
